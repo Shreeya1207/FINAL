@@ -1,0 +1,331 @@
+{
+  "bills": {
+    "bill1": {
+      "customer": {
+        "name": "Ishita Zope",
+        "age": 25,
+        "phone": "9834996231",
+        "email": "ishita.zope@gmail.com"
+      },
+      "date": "22-02-2026",
+      "medicines": [
+        {
+          "medicine": "Paracetamol",
+          "dosage": "500mg",
+          "type": "Tablet",
+          "quantity": 2,
+          "unitPrice": 10,
+          "totalPrice": 20
+        },
+        {
+          "medicine": "Cetirizine",
+          "dosage": "10mg",
+          "type": "Tablet",
+          "quantity": 1,
+          "unitPrice": 10,
+          "totalPrice": 10
+        }
+      ],
+      "grandTotal": 30,
+      "actions": {
+        "sendBillEmail": true
+      }
+    },
+
+    "bill2": {
+      "customer": {
+        "name": "Rahul Sharma",
+        "age": 32,
+        "phone": "9823456781",
+        "email": "rahul.sharma@gmail.com"
+      },
+      "date": "22-02-2026",
+      "medicines": [
+        {
+          "medicine": "Ibuprofen",
+          "dosage": "400mg",
+          "type": "Tablet",
+          "quantity": 2,
+          "unitPrice": 15,
+          "totalPrice": 30
+        },
+        {
+          "medicine": "Pantoprazole",
+          "dosage": "40mg",
+          "type": "Tablet",
+          "quantity": 1,
+          "unitPrice": 55,
+          "totalPrice": 55
+        }
+      ],
+      "grandTotal": 85,
+      "actions": {
+        "sendBillEmail": true
+      }
+    },
+
+    "bill3": {
+      "customer": {
+        "name": "Arjun Mehta",
+        "age": 55,
+        "phone": "9765432109",
+        "email": "arjun.mehta@gmail.com"
+      },
+      "date": "21-02-2026",
+      "medicines": [
+        {
+          "medicine": "Metformin",
+          "dosage": "500mg",
+          "type": "Tablet",
+          "quantity": 2,
+          "unitPrice": 60,
+          "totalPrice": 120
+        },
+        {
+          "medicine": "Amlodipine",
+          "dosage": "5mg",
+          "type": "Tablet",
+          "quantity": 1,
+          "unitPrice": 75,
+          "totalPrice": 75
+        },
+        {
+          "medicine": "Atorvastatin",
+          "dosage": "10mg",
+          "type": "Tablet",
+          "quantity": 1,
+          "unitPrice": 110,
+          "totalPrice": 110
+        }
+      ],
+      "grandTotal": 305,
+      "actions": {
+        "sendBillEmail": true
+      }
+    },
+
+    "bill4": {
+      "customer": {
+        "name": "Neha Verma",
+        "age": 29,
+        "phone": "9654321098",
+        "email": "neha.verma@gmail.com"
+      },
+      "date": "21-02-2026",
+      "medicines": [
+        {
+          "medicine": "Azithromycin",
+          "dosage": "500mg",
+          "type": "Tablet",
+          "quantity": 1,
+          "unitPrice": 95,
+          "totalPrice": 95
+        },
+        {
+          "medicine": "Ibuprofen",
+          "dosage": "400mg",
+          "type": "Tablet",
+          "quantity": 2,
+          "unitPrice": 15,
+          "totalPrice": 30
+        }
+      ],
+      "grandTotal": 125,
+      "actions": {
+        "sendBillEmail": true
+      }
+    },
+
+    "bill5": {
+      "customer": {
+        "name": "Karan Singh",
+        "age": 47,
+        "phone": "9543210987",
+        "email": "karan.singh@gmail.com"
+      },
+      "date": "20-02-2026",
+      "medicines": [
+        {
+          "medicine": "Insulin Glargine",
+          "dosage": "100IU",
+          "type": "Injection",
+          "quantity": 1,
+          "unitPrice": 500,
+          "totalPrice": 500
+        },
+        {
+          "medicine": "Metformin",
+          "dosage": "1000mg",
+          "type": "Tablet",
+          "quantity": 2,
+          "unitPrice": 65,
+          "totalPrice": 130
+        }
+      ],
+      "grandTotal": 630,
+      "actions": {
+        "sendBillEmail": true
+      }
+    },
+
+    "bill6": {
+      "customer": {
+        "name": "Pooja Nair",
+        "age": 34,
+        "phone": "9432109876",
+        "email": "pooja.nair@gmail.com"
+      },
+      "date": "19-02-2026",
+      "medicines": [
+        {
+          "medicine": "Cetirizine",
+          "dosage": "10mg",
+          "type": "Tablet",
+          "quantity": 3,
+          "unitPrice": 10,
+          "totalPrice": 30
+        },
+        {
+          "medicine": "Fluticasone",
+          "dosage": "Nasal Spray",
+          "type": "Spray",
+          "quantity": 1,
+          "unitPrice": 180,
+          "totalPrice": 180
+        }
+      ],
+      "grandTotal": 210,
+      "actions": {
+        "sendBillEmail": true
+      }
+    },
+
+    "bill7": {
+      "customer": {
+        "name": "Rohan Desai",
+        "age": 60,
+        "phone": "9321098765",
+        "email": "rohan.desai@gmail.com"
+      },
+      "date": "18-02-2026",
+      "medicines": [
+        {
+          "medicine": "Telmisartan",
+          "dosage": "40mg",
+          "type": "Tablet",
+          "quantity": 1,
+          "unitPrice": 140,
+          "totalPrice": 140
+        },
+        {
+          "medicine": "Clopidogrel",
+          "dosage": "75mg",
+          "type": "Tablet",
+          "quantity": 1,
+          "unitPrice": 180,
+          "totalPrice": 180
+        }
+      ],
+      "grandTotal": 320,
+      "actions": {
+        "sendBillEmail": true
+      }
+    },
+
+    "bill8": {
+      "customer": {
+        "name": "Sneha Kulkarni",
+        "age": 38,
+        "phone": "9210987654",
+        "email": "sneha.kulkarni@gmail.com"
+      },
+      "date": "18-02-2026",
+      "medicines": [
+        {
+          "medicine": "Omeprazole",
+          "dosage": "20mg",
+          "type": "Capsule",
+          "quantity": 1,
+          "unitPrice": 60,
+          "totalPrice": 60
+        },
+        {
+          "medicine": "Sucralfate",
+          "dosage": "1g",
+          "type": "Tablet",
+          "quantity": 1,
+          "unitPrice": 70,
+          "totalPrice": 70
+        }
+      ],
+      "grandTotal": 130,
+      "actions": {
+        "sendBillEmail": true
+      }
+    },
+
+    "bill9": {
+      "customer": {
+        "name": "Vikram Joshi",
+        "age": 45,
+        "phone": "9109876543",
+        "email": "vikram.joshi@gmail.com"
+      },
+      "date": "16-02-2026",
+      "medicines": [
+        {
+          "medicine": "Losartan",
+          "dosage": "50mg",
+          "type": "Tablet",
+          "quantity": 1,
+          "unitPrice": 130,
+          "totalPrice": 130
+        },
+        {
+          "medicine": "Atorvastatin",
+          "dosage": "20mg",
+          "type": "Tablet",
+          "quantity": 1,
+          "unitPrice": 110,
+          "totalPrice": 110
+        }
+      ],
+      "grandTotal": 240,
+      "actions": {
+        "sendBillEmail": true
+      }
+    },
+
+    "bill10": {
+      "customer": {
+        "name": "Suresh Iyer",
+        "age": 62,
+        "phone": "9665432109",
+        "email": "suresh.iyer@gmail.com"
+      },
+      "date": "14-02-2026",
+      "medicines": [
+        {
+          "medicine": "Metoprolol",
+          "dosage": "25mg",
+          "type": "Tablet",
+          "quantity": 2,
+          "unitPrice": 45,
+          "totalPrice": 90
+        },
+        {
+          "medicine": "Furosemide",
+          "dosage": "40mg",
+          "type": "Tablet",
+          "quantity": 1,
+          "unitPrice": 55,
+          "totalPrice": 55
+        }
+      ],
+      "grandTotal": 145,
+      "actions": {
+        "sendBillEmail": true
+      }
+    }
+  }
+}

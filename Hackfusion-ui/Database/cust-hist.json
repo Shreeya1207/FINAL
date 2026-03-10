@@ -1,0 +1,288 @@
+{
+  "customers": {
+    "1": {
+      "name": "Ishita Zope",
+      "age": 25,
+      "phone": "9834996231",
+      "gender": "Female",
+      "regularMeds": [],
+      "symptoms": [],
+      "visits": {
+        "visit1": {
+          "date": "20-02-2026",
+          "rx": false,
+          "medicines": {
+            "1": { "medicine": "Paracetamol 500mg", "type": "Tablet", "qty": 2, "bill": 20 },
+            "2": { "medicine": "Cetirizine 10mg", "type": "Tablet", "qty": 1, "bill": 10 },
+            "3": { "medicine": "ORS Sachet", "type": "Sachet", "qty": 2, "bill": 40 }
+          }
+        },
+        "visit2": {
+          "date": "05-01-2026",
+          "rx": false,
+          "medicines": {
+            "1": { "medicine": "Ibuprofen 400mg", "type": "Tablet", "qty": 1, "bill": 15 },
+            "2": { "medicine": "Vitamin C 500mg", "type": "Tablet", "qty": 1, "bill": 25 }
+          }
+        }
+      }
+    },
+
+    "2": {
+      "name": "Rahul Sharma",
+      "age": 32,
+      "phone": "9823456781",
+      "gender": "Male",
+      "regularMeds": [],
+      "symptoms": [],
+      "visits": {
+        "visit1": {
+          "date": "20-02-2026",
+          "rx": false,
+          "medicines": {
+            "1": { "medicine": "Ibuprofen 400mg", "type": "Tablet", "qty": 1, "bill": 15 },
+            "2": { "medicine": "Pantoprazole 40mg", "type": "Tablet", "qty": 1, "bill": 55 },
+            "3": { "medicine": "ORS Sachet", "type": "Sachet", "qty": 3, "bill": 60 }
+          }
+        },
+        "visit2": {
+          "date": "10-01-2026",
+          "rx": false,
+          "medicines": {
+            "1": { "medicine": "Paracetamol 650mg", "type": "Tablet", "qty": 2, "bill": 30 },
+            "2": { "medicine": "Cetirizine 10mg", "type": "Tablet", "qty": 1, "bill": 10 }
+          }
+        }
+      }
+    },
+
+    "3": {
+      "name": "Arjun Mehta",
+      "age": 55,
+      "phone": "9765432109",
+      "gender": "Male",
+      "regularMeds": ["Metformin 500mg", "Amlodipine 5mg", "Atorvastatin 10mg"],
+      "symptoms": ["Diabetes (Type 2)", "Hypertension", "High Cholesterol"],
+      "visits": {
+        "visit1": {
+          "date": "19-02-2026",
+          "rx": true,
+          "medicines": {
+            "1": { "medicine": "Metformin 500mg", "type": "Tablet", "qty": 2, "bill": 120 },
+            "2": { "medicine": "Amlodipine 5mg", "type": "Tablet", "qty": 1, "bill": 75 },
+            "3": { "medicine": "Atorvastatin 10mg", "type": "Tablet", "qty": 1, "bill": 110 },
+            "4": { "medicine": "Aspirin 75mg", "type": "Tablet", "qty": 1, "bill": 40 }
+          }
+        },
+        "visit2": {
+          "date": "18-01-2026",
+          "rx": true,
+          "medicines": {
+            "1": { "medicine": "Metformin 500mg", "type": "Tablet", "qty": 2, "bill": 120 },
+            "2": { "medicine": "Amlodipine 5mg", "type": "Tablet", "qty": 1, "bill": 75 },
+            "3": { "medicine": "Glibenclamide 5mg", "type": "Tablet", "qty": 1, "bill": 95 }
+          }
+        },
+        "visit3": {
+          "date": "05-12-2025",
+          "rx": true,
+          "medicines": {
+            "1": { "medicine": "Metformin 500mg", "type": "Tablet", "qty": 2, "bill": 120 },
+            "2": { "medicine": "Atorvastatin 10mg", "type": "Tablet", "qty": 1, "bill": 110 },
+            "3": { "medicine": "Amlodipine 5mg", "type": "Tablet", "qty": 1, "bill": 75 },
+            "4": { "medicine": "Vitamin D3 60K", "type": "Capsule", "qty": 1, "bill": 85 },
+            "5": { "medicine": "Aspirin 75mg", "type": "Tablet", "qty": 1, "bill": 40 }
+          }
+        }
+      }
+    },
+
+    "4": {
+      "name": "Neha Verma",
+      "age": 29,
+      "phone": "9654321098",
+      "gender": "Female",
+      "regularMeds": [],
+      "symptoms": [],
+      "visits": {
+        "visit1": {
+          "date": "19-02-2026",
+          "rx": true,
+          "medicines": {
+            "1": { "medicine": "Azithromycin 500mg", "type": "Tablet", "qty": 1, "bill": 95 },
+            "2": { "medicine": "Ibuprofen 400mg", "type": "Tablet", "qty": 2, "bill": 30 },
+            "3": { "medicine": "Pantoprazole 40mg", "type": "Tablet", "qty": 1, "bill": 55 }
+          }
+        },
+        "visit2": {
+          "date": "10-12-2025",
+          "rx": false,
+          "medicines": {
+            "1": { "medicine": "Cetirizine 10mg", "type": "Tablet", "qty": 2, "bill": 20 },
+            "2": { "medicine": "Montelukast 10mg", "type": "Tablet", "qty": 1, "bill": 75 }
+          }
+        }
+      }
+    },
+
+    "5": {
+      "name": "Karan Singh",
+      "age": 47,
+      "phone": "9543210987",
+      "gender": "Male",
+      "regularMeds": ["Insulin Glargine 100IU", "Metformin 1000mg"],
+      "symptoms": ["Diabetes (Type 1)", "Neuropathy"],
+      "visits": {
+        "visit1": {
+          "date": "19-02-2026",
+          "rx": true,
+          "medicines": {
+            "1": { "medicine": "Insulin Glargine", "type": "Injection", "qty": 1, "bill": 500 },
+            "2": { "medicine": "Metformin 1000mg", "type": "Tablet", "qty": 2, "bill": 130 },
+            "3": { "medicine": "Vitamin B12", "type": "Tablet", "qty": 1, "bill": 65 }
+          }
+        },
+        "visit2": {
+          "date": "01-02-2026",
+          "rx": true,
+          "medicines": {
+            "1": { "medicine": "Insulin Glargine", "type": "Injection", "qty": 1, "bill": 500 },
+            "2": { "medicine": "Metformin 1000mg", "type": "Tablet", "qty": 2, "bill": 130 },
+            "3": { "medicine": "Gabapentin 300mg", "type": "Capsule", "qty": 1, "bill": 110 },
+            "4": { "medicine": "Vitamin B12", "type": "Tablet", "qty": 1, "bill": 65 }
+          }
+        },
+        "visit3": {
+          "date": "01-01-2026",
+          "rx": true,
+          "medicines": {
+            "1": { "medicine": "Insulin Glargine", "type": "Injection", "qty": 1, "bill": 500 },
+            "2": { "medicine": "Metformin 1000mg", "type": "Tablet", "qty": 2, "bill": 130 }
+          }
+        }
+      }
+    },
+
+    "6": {
+      "name": "Pooja Nair",
+      "age": 34,
+      "phone": "9432109876",
+      "gender": "Female",
+      "regularMeds": ["Cetirizine 10mg"],
+      "symptoms": ["Chronic Allergic Rhinitis"],
+      "visits": {
+        "visit1": {
+          "date": "18-02-2026",
+          "rx": false,
+          "medicines": {
+            "1": { "medicine": "Cetirizine 10mg", "type": "Tablet", "qty": 3, "bill": 30 },
+            "2": { "medicine": "Montelukast 10mg", "type": "Tablet", "qty": 1, "bill": 75 },
+            "3": { "medicine": "Fluticasone Spray", "type": "Spray", "qty": 1, "bill": 180 }
+          }
+        },
+        "visit2": {
+          "date": "10-01-2026",
+          "rx": false,
+          "medicines": {
+            "1": { "medicine": "Cetirizine 10mg", "type": "Tablet", "qty": 3, "bill": 30 },
+            "2": { "medicine": "Levocetirizine 5mg", "type": "Tablet", "qty": 2, "bill": 50 }
+          }
+        },
+        "visit3": {
+          "date": "05-12-2025",
+          "rx": true,
+          "medicines": {
+            "1": { "medicine": "Montelukast 10mg", "type": "Tablet", "qty": 1, "bill": 75 },
+            "2": { "medicine": "Cetirizine 10mg", "type": "Tablet", "qty": 2, "bill": 20 },
+            "3": { "medicine": "Prednisolone 5mg", "type": "Tablet", "qty": 1, "bill": 35 }
+          }
+        }
+      }
+    },
+
+    "7": {
+      "name": "Rohan Desai",
+      "age": 60,
+      "phone": "9321098765",
+      "gender": "Male",
+      "regularMeds": ["Amlodipine 5mg", "Telmisartan 40mg", "Clopidogrel 75mg"],
+      "symptoms": ["Hypertension", "Coronary Artery Disease", "Post-Angioplasty"],
+      "visits": {
+        "visit1": {
+          "date": "18-02-2026",
+          "rx": true,
+          "medicines": {
+            "1": { "medicine": "Amlodipine 5mg", "type": "Tablet", "qty": 2, "bill": 150 },
+            "2": { "medicine": "Telmisartan 40mg", "type": "Tablet", "qty": 1, "bill": 140 },
+            "3": { "medicine": "Clopidogrel 75mg", "type": "Tablet", "qty": 1, "bill": 180 },
+            "4": { "medicine": "Aspirin 75mg", "type": "Tablet", "qty": 1, "bill": 40 },
+            "5": { "medicine": "Atorvastatin 40mg", "type": "Tablet", "qty": 1, "bill": 130 }
+          }
+        }
+      }
+    },
+
+    "8": {
+      "name": "Sneha Kulkarni",
+      "age": 38,
+      "phone": "9210987654",
+      "gender": "Female",
+      "regularMeds": ["Omeprazole 20mg"],
+      "symptoms": ["GERD", "Acid Reflux"],
+      "visits": {
+        "visit1": {
+          "date": "18-02-2026",
+          "rx": false,
+          "medicines": {
+            "1": { "medicine": "Omeprazole 20mg", "type": "Capsule", "qty": 1, "bill": 60 },
+            "2": { "medicine": "Domperidone 10mg", "type": "Tablet", "qty": 2, "bill": 40 },
+            "3": { "medicine": "Sucralfate 1g", "type": "Tablet", "qty": 1, "bill": 70 }
+          }
+        }
+      }
+    },
+
+    "9": {
+      "name": "Vikram Joshi",
+      "age": 45,
+      "phone": "9109876543",
+      "gender": "Male",
+      "regularMeds": ["Atorvastatin 20mg", "Losartan 50mg"],
+      "symptoms": ["Hypertension", "Dyslipidemia"],
+      "visits": {
+        "visit1": {
+          "date": "16-02-2026",
+          "rx": true,
+          "medicines": {
+            "1": { "medicine": "Atorvastatin 20mg", "type": "Tablet", "qty": 1, "bill": 110 },
+            "2": { "medicine": "Losartan 50mg", "type": "Tablet", "qty": 1, "bill": 130 },
+            "3": { "medicine": "Aspirin 75mg", "type": "Tablet", "qty": 1, "bill": 40 },
+            "4": { "medicine": "Vitamin D3", "type": "Capsule", "qty": 1, "bill": 85 }
+          }
+        }
+      }
+    },
+
+    "10": {
+      "name": "Suresh Iyer",
+      "age": 62,
+      "phone": "9665432109",
+      "gender": "Male",
+      "regularMeds": ["Clopidogrel 75mg", "Aspirin 75mg", "Metoprolol 25mg"],
+      "symptoms": ["Heart Failure", "Atrial Fibrillation", "Hypertension"],
+      "visits": {
+        "visit1": {
+          "date": "14-02-2026",
+          "rx": true,
+          "medicines": {
+            "1": { "medicine": "Clopidogrel 75mg", "type": "Tablet", "qty": 1, "bill": 180 },
+            "2": { "medicine": "Aspirin 75mg", "type": "Tablet", "qty": 1, "bill": 40 },
+            "3": { "medicine": "Metoprolol 25mg", "type": "Tablet", "qty": 2, "bill": 90 },
+            "4": { "medicine": "Furosemide 40mg", "type": "Tablet", "qty": 1, "bill": 55 },
+            "5": { "medicine": "Spironolactone 25mg", "type": "Tablet", "qty": 1, "bill": 75 }
+          }
+        }
+      }
+    }
+  }
+}
